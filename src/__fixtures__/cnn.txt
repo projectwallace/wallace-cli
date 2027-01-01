@@ -1,6 +1,6 @@
 ───────────────────────────────────────────────────────────
 Lines of Code │ Filesize │ Rules │ Selectors │ Declarations
-23,392        │ 796 kB   │ 4,797 │ 8,890     │ 13,258
+23,390        │ 796 kB   │ 4,797 │ 8,888     │ 13,258
 ───────────────────────────────────────────────────────────
 
 Comments                 3.06 kB   (93 items)
@@ -16,7 +16,7 @@ Complexity                     5         5.67           18
 Specificity                0/3/0  0.0/3.3/0.3        2/2/1
 
                            Total       Unique        Ratio
-All Selectors              8,890        6,594        74.2%
+All Selectors              8,888        6,592        74.2%
 ID Selectors                 298          197        66.1%
 Accessibility                  0            0         0.0%
 Vendor prefixed               59           13        22.0%
